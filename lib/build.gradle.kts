@@ -23,6 +23,7 @@ android {
     namespace = "at.bitfire.cert4android"
 
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         minSdk = 23            // Android 6
