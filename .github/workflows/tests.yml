@@ -23,7 +23,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
 
       - name: Check
-        run: ./gradlew --configuration-cache --build-cache lib:check
+        run: ./gradlew --configuration-cache --build-cache lib:check sample-app:assembleDebug
 
   test_on_emulator:
     name: Tests with emulator

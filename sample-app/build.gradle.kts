@@ -7,13 +7,14 @@ android {
     namespace = "at.bitfire.cert4android.demo"
 
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "at.bitfire.cert4android.demo"
         versionCode = 1
         versionName = "1.0.0"
 
-        minSdk = 23
+        minSdk = 24
         targetSdk = 36
 
         vectorDrawables {
